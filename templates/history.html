@@ -1,0 +1,19 @@
+{% extends 'layout.html' %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{url_for('static', filename='history.css')}}">
+{% endblock %}
+
+{% block body %}
+    {% for journal in journals %}
+        <div class="container" style="margin-bottom: 30px;">
+            <div class="card">
+                <div class="card-body">
+                    {{ journal["journal"] }} <br><br>
+                    Mood: {{ journal["mood"] }} <br>
+                    Journal date: {{ journal["created_at"] }}
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+{% endblock %}

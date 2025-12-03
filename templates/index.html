@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block head %}
+    <script src="{{ url_for('static', filename='index.js') }}"></script>
+{% endblock %}
+
+{% block body %}
+    <div class="d-flex justify-content-center align-items-center" style="height: 55vh;">
+        <div class="container p-4 rounded  text-dark">
+            <h2 id="quote"></h2>
+            <p id="author"></p>
+        </div>
+    </div>
+{% endblock %}

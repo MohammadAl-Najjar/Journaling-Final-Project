@@ -1,0 +1,29 @@
+body{
+    background-color: #f1f1f1;
+    font-family: "Chela One", system-ui;
+    color: #F4F4F8;
+}
+
+.header-box{
+    height: 90px;
+    color: #f1f1f1;
+    padding-top: 20px;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    color: #f1f1f1;
+}
+
+a {
+    text-decoration: none;
+}
+
+.name{
+    color: #f1f1f1;
+}

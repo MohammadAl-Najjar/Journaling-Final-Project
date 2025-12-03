@@ -1,0 +1,30 @@
+{% extends 'layout.html' %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{url_for('static', filename='journal.css')}}">
+{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <form action="/journal" method="post" style="width: 100%;">
+            <div class="form-floating">
+                <textarea name="journal" required class="form-control" placeholder="j" rows="5" style="height: 150px;"></textarea>
+                <label class="form-label text-dark" for="journal">Talk about what you went through today</label>
+            </div>
+            <select class="form-select" name="mood" style="width: 100%;" required>
+                <option value="" disabled selected>How do you feel right now?</option>
+                <option value="happy">Happy</option>
+                <option value="confused">Confused</option>
+                <option value="neutral">Neutral</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+            </select>
+            <button type="submit" class="btn btn-dark">Save</button>
+        </form>
+        {% for category ,message in get_flashed_messages(with_categories=true) %}
+            <div class="alert alert-{{category}}" role="alert">
+                {{message}}
+            </div>
+        {% endfor %}
+    </div>
+{% endblock %}
